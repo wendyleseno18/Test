@@ -9,11 +9,11 @@ import UgcGallery from "./components/UgcGallery";
 
 function App() {
   //Instance ID
-  let InstanceId_Widget = "1175317";
+  let InstanceId_Widget = "1118550";
   let InstanceId_QA = "";
-  let InstanceId_SEO = "1175322";
-  let InstanceId_Carousel = "1175321";
-  let InstanceId_StarRating = "1175320";
+  let InstanceId_SEO = "";
+  let InstanceId_Carousel = "";
+  let InstanceId_StarRating = "";
   let InstanceId_PromotedProd = "";
   let InstanceId_UgcGallery = "";
   let InstanceId_ReviewsTab = "";
@@ -37,7 +37,7 @@ function App() {
         <div class="accordion" id="accordionExample">
           <Widget
             instanceid={InstanceId_Widget}
-            productid="KRSJ003T"
+            productid={ProductId}
             active="true"
             heading="Reviews Widget"
             clipboardheading={ClipBoardHeading}
@@ -85,7 +85,7 @@ function App() {
 
           <StarRating
             instanceid={InstanceId_StarRating}
-            productid="KRSJ003T"
+            productid={ProductId}
             active="false"
             heading="Star Rating"
             clipboardheading={ClipBoardHeading}
